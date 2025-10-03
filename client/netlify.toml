@@ -1,0 +1,10 @@
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page app routing (React Router, etc.)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
